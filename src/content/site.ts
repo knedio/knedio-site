@@ -25,6 +25,8 @@ export type Project = {
   year: string;
   category: string;
   url: string;
+  /** Extra outbound links shown beside the site link, e.g. an app store listing. */
+  links?: Link[];
   summary: string;
   description: string;
   role: string;
@@ -38,6 +40,8 @@ export type Project = {
 
 export type Role = {
   company: string;
+  /** Company site. When set, the company name links out. */
+  url?: string;
   title: string;
   start: string;
   end: string;
@@ -159,9 +163,10 @@ export const projects: Project[] = [
     year: "2026",
     category: "Mobile app & website",
     url: "https://novrixsports.com",
+    links: [{ label: "App Store", href: "https://apps.apple.com/app/id6820011456" }],
     summary: "For the person running open play at a club. The queue, the score, and who’s up next.",
     description:
-      "It lives on the organiser’s iPhone or iPad and keeps working with no signal, in English or Bisaya, for seven sports. Players follow along on a page in the browser, so they don’t need the app. The same phone runs the club tournament.",
+      "It lives on the organiser’s iPhone or iPad and keeps working with no signal, in English or Bisaya, for seven sports. Courts fill fairly, players follow a live board on their own phones without the app, and the recap shows who still owes fees. The same phone runs the club tournament: knockout, double elimination, round robin, groups or Swiss. It’s on the App Store now, with Android coming.",
     role: "Developer: mobile app, website and backend",
     contributions: [
       "iPhone and iPad app in React Native that works offline",
@@ -172,7 +177,7 @@ export const projects: Project[] = [
     stack: ["React Native", "Next.js", "TypeScript", "Supabase"],
     cover: {
       src: novrixHome,
-      alt: "Novrix Sports website: “Run the queue. Keep the score. Everyone knows who’s next.” beside two phones showing the app.",
+      alt: "Novrix Sports website: “Run the queue. Keep the score. Everyone knows who’s next.” with an App Store button, beside two phones showing the queue and a court scoreboard.",
     },
     screens: [
       { src: novrixCourts, alt: "Novrix app courts view with a live doubles score of 18 to 15." },
@@ -186,6 +191,15 @@ export const projects: Project[] = [
 ];
 
 export const experience: Role[] = [
+  {
+    company: "Bluedrive",
+    url: "https://bluedrive.io/",
+    title: "Full-Stack Developer",
+    start: "Sep 2025",
+    end: "Nov 2026",
+    summary: "Full-stack developer, building the frontend and helping with backend work and server setup.",
+    highlights: ["The team builds in Cursor day to day", "Helped with backend work and set up servers"],
+  },
   {
     company: "Engagis, Inc.",
     title: "Mid-level Developer",

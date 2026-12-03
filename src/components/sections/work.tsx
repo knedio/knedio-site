@@ -33,7 +33,7 @@ const hostOf = (url: string) => new URL(url).host.replace(/^www\./, "");
 
 const ProjectCase = ({ project, index }: { project: Project; index: number }) => {
   const number = String(index + 1).padStart(2, "0");
-  const host = hostOf(project.url);
+  const links = [{ label: hostOf(project.url), href: project.url }, ...(project.links ?? [])];
 
   return (
     <article id={project.slug} aria-labelledby={`${project.slug}-title`} className="mt-24 first:mt-0 md:mt-36">
@@ -47,18 +47,23 @@ const ProjectCase = ({ project, index }: { project: Project; index: number }) =>
             {project.name}
           </h3>
         </div>
-        <ExternalLink
-          href={project.url}
-          className="group inline-flex items-center gap-2 text-sm text-muted transition-colors duration-300 hover:text-fg"
-        >
-          <span className="link-draw">{host}</span>
-          <ArrowUpRight
-            size={15}
-            strokeWidth={1.5}
-            aria-hidden="true"
-            className="transition-transform duration-500 ease-out-quint group-hover:translate-x-0.5 group-hover:-translate-y-0.5"
-          />
-        </ExternalLink>
+        <div className="flex flex-wrap gap-x-6 gap-y-2">
+          {links.map((link) => (
+            <ExternalLink
+              key={link.href}
+              href={link.href}
+              className="group inline-flex items-center gap-2 text-sm text-muted transition-colors duration-300 hover:text-fg"
+            >
+              <span className="link-draw">{link.label}</span>
+              <ArrowUpRight
+                size={15}
+                strokeWidth={1.5}
+                aria-hidden="true"
+                className="transition-transform duration-500 ease-out-quint group-hover:translate-x-0.5 group-hover:-translate-y-0.5"
+              />
+            </ExternalLink>
+          ))}
+        </div>
       </Reveal>
 
       <Reveal className="mt-8 md:mt-10">

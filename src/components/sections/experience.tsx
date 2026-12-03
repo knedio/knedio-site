@@ -1,4 +1,5 @@
 import { copy, experience } from "@/content/site";
+import { ExternalLink } from "@/components/external-link";
 import { Reveal } from "@/components/reveal";
 import { Section } from "@/components/section";
 
@@ -22,7 +23,15 @@ export const Experience = () => {
               {role.start} – {role.end}
             </p>
             <div>
-              <h3 className="font-medium text-fg">{role.company}</h3>
+              <h3 className="font-medium text-fg">
+                {role.url ? (
+                  <ExternalLink href={role.url} className="link-draw">
+                    {role.company}
+                  </ExternalLink>
+                ) : (
+                  role.company
+                )}
+              </h3>
               <p className="text-sm text-muted">{role.title}</p>
             </div>
             <div className="text-sm text-muted">
