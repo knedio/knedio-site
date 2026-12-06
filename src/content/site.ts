@@ -192,25 +192,30 @@ export const projects: Project[] = [
 
 export const experience: Role[] = [
   {
-    company: "Bluedrive",
+    company: "Bluedrive IT Services",
     url: "https://bluedrive.io/",
     title: "Full-Stack Developer",
     start: "Sep 2025",
-    end: "Nov 2026",
-    summary: "Full-stack developer, building the frontend and helping with backend work and server setup.",
-    highlights: ["The team builds in Cursor day to day", "Helped with backend work and set up servers"],
+    end: "Dec 2026",
+    summary:
+      "Developed and maintained full-stack fintech applications, including payment processing, transaction management, and financial reporting systems.",
+    highlights: [
+      "Assisted with server configuration and application deployment",
+      "Used AI tools like Claude Code and Cursor for daily development, debugging, code improvements, and code reviews",
+    ],
   },
   {
     company: "Engagis, Inc.",
+    url: "https://engagis.com/",
     title: "Mid-level Developer",
     start: "Sep 2020",
-    end: "Aug 2026",
-    summary: "Looked after a core project: the plan, most of the building, and working with the other teams on it.",
+    end: "Nov 2026",
+    summary:
+      "Took ownership of a core company project, leading development and collaborating with cross-functional teams.",
     highlights: [
-      "Ran sprint planning, stand-ups, and retrospectives in Jira",
-      "Refactored as we went, so the code stayed something people could change",
-      "Kept the schedule lined up with what the business had actually asked for",
-      "Changed the team’s workflow where it was slowing the work down",
+      "Managed sprint planning, daily stand-ups, and project deliverables using Jira and Agile Scrum",
+      "Improved code quality, application performance, and development workflows through refactoring and best practices",
+      "Used AI tools like Claude Code and Cursor for daily development, debugging, code improvements, and code reviews",
     ],
   },
   {
@@ -218,15 +223,17 @@ export const experience: Role[] = [
     title: "Front-end Developer",
     start: "Oct 2023",
     end: "Feb 2025",
-    summary: "Frontend for ARKHON, a product for buying and selling digital assets, on the web and on mobile.",
-    highlights: ["React and React Native, on an Agile team"],
+    summary:
+      "Contributed to the development of ARKHON, a SaaS platform for digital asset brokerage, across both web and mobile platforms.",
+    highlights: ["Delivered front-end features using React and React Native as part of an Agile team"],
   },
   {
     company: "Sourcepass, Inc.",
+    url: "https://sourcepass.com/",
     title: "Front-end Developer",
     start: "Oct 2022",
     end: "Mar 2023",
-    summary: "Screens for internal web apps, built from the designs I was handed.",
+    summary: "Implemented UI components and features based on design specs for internal web applications.",
     highlights: [],
   },
   {
@@ -234,28 +241,28 @@ export const experience: Role[] = [
     title: "Front-end Developer",
     start: "Jan 2022",
     end: "Oct 2022",
-    summary: "Gamification for enterprise clients, split across a micro-frontend setup.",
-    highlights: ["Shared modules and UI packages, published to a private npm registry"],
+    summary: "Developed gamification features for enterprise clients using a microfrontend architecture.",
+    highlights: ["Created reusable modules and UI packages distributed via private npm registries"],
   },
   {
     company: "Epasnets",
     title: "Full-Stack Developer",
     start: "Mar 2020",
     end: "Oct 2020",
-    summary: "A voucher system for several stores, frontend and backend, started from nothing.",
-    highlights: ["Store management, creating vouchers, and Stripe for the payments"],
+    summary: "Built a voucher-based multi-store platform from scratch, handling both frontend and backend development.",
+    highlights: ["Implemented store management, voucher creation, and integrated Stripe for payment processing"],
   },
   {
     company: "Fligno Software Philippines",
+    url: "https://fligno.com/",
     title: "Full-Stack Developer",
     start: "Mar 2019",
     end: "Jul 2020",
     summary:
-      "Often the only developer on the project. I handled the web, the mobile app, the backend, the planning, and the client calls.",
+      "Handled multiple projects simultaneously, working both independently and collaboratively with cross-functional teams.",
     highlights: [
-      "Ran several client projects at once, each one mostly on my own",
-      "Scoped and planned the work with clients, then built it",
-      "Shipped web, mobile, and backend work without a second developer to hand things to",
+      "Developed web and mobile applications across the full stack, including frontend, backend, and API integration",
+      "Communicated directly with clients for requirements and project coordination",
     ],
   },
   {
@@ -263,8 +270,12 @@ export const experience: Role[] = [
     title: "Junior Developer",
     start: "Apr 2018",
     end: "Jan 2019",
-    summary: "My first job. Websites, mobile apps, and the APIs connecting them.",
-    highlights: [],
+    summary:
+      "Handled multiple projects simultaneously, working both independently and collaboratively with cross-functional teams.",
+    highlights: [
+      "Developed web and mobile applications across the full stack, including frontend, backend, and API integration",
+      "Communicated directly with clients for requirements and project coordination",
+    ],
   },
 ];
 
